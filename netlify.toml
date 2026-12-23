@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# This is a plain HTML site: there is nothing to build, so the files in the
+# repository root are published as they are.
+[build]
+  command = "echo 'Static site: no build step needed'"
+  publish = "."
